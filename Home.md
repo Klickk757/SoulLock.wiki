@@ -30,3 +30,4 @@ This makes SoulLock perfect for quest rewards, special event gear, or unique ser
 - [Commands & Permissions](Commands-&-Permissions)  
 - [Configuration](Configuration)  
 - [Changelog](Changelog)  
+- [FAQ Page](FAQ-Page)  
