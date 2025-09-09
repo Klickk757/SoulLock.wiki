@@ -1,6 +1,6 @@
 # 🪄 SoulLock Plugin
 
-**SoulLock v1.2.1** is a Paper plugin for Minecraft 1.21.4 that allows you to **bind tools and weapons to a specific player**.  
+**SoulLock** is a Paper plugin for Minecraft 1.21.4 that allows you to **bind tools and weapons to a specific player**.  
 Only the owner of a Soul Bound item can pick it up, use it, or remove it from a chest.  
 
 This makes SoulLock perfect for quest rewards, special event gear, or unique server loot.
