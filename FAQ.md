@@ -29,3 +29,4 @@ SoulLock is built for **Paper 1.21.4**. It may also work on forks like Purpur or
 
 ## ⚙️ Do players get any commands by default?
 No. All commands require explicit permissions. Use a permissions plugin like [LuckPerms](https://luckperms.net/) to assign them.
+*Note: OPs and Console can always use all commands automatically.*
