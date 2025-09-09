@@ -2,6 +2,7 @@
 
 Every SoulLock command requires an explicit permission node.  
 By default, **no commands are available until you assign nodes** with a permission plugin such as LuckPerms.
+*Note: OPs and Console can always use all commands automatically.*
 
 ---
 
